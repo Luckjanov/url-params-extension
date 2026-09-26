@@ -13,19 +13,24 @@ _locales/<lang>/messages.json   UI strings (en = default, ru)
 icons/                          Extension icons (16, 32, 48, 128 px)
 ```
 
-## Load in Chrome
+## Install
 
-1. Open `chrome://extensions`
-2. Enable **Developer mode**
-3. Click **Load unpacked** and select this folder
-4. Pin the extension via the puzzle-piece icon to show it on the toolbar
+1. Download `url-params-<version>.zip` from the [latest release](https://github.com/Luckjanov/url-params-extension/releases/latest) and unzip it
+2. Open `chrome://extensions`
+3. Enable **Developer mode**
+4. Click **Load unpacked** and select the unzipped folder (or this repository folder, when developing)
+5. Pin the extension via the puzzle-piece icon to show it on the toolbar
 
-## Build
+To update, download the new zip, replace the folder contents and click the reload icon on the extension card.
+
+## Build and release
 
 `scripts/build.sh` packages the extension into `dist/url-params-<version>.zip` (version is taken from `manifest.json`).
 
-Every push to `main` runs the [Build workflow](.github/workflows/build.yml), which produces the same zip and attaches it
-to the workflow run as an artifact (Actions → Build → run → **Artifacts**).
+Every push to `main` runs the [Build workflow](.github/workflows/build.yml), which builds the zip and attaches it to the run
+as an artifact. If the `version` in `manifest.json` has not been released yet, the workflow also creates a GitHub release
+`v<version>` with the zip and notes generated from the commits since the previous release.
+To publish a new release, bump `version` in `manifest.json` and push to `main`.
 
 ## Usage
 
