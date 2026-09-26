@@ -1,0 +1,284 @@
+{
+  "extName": {
+    "message": "URL Params",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "View and edit URL query parameters.",
+    "description": "Extension description"
+  },
+  "commandOpen": {
+    "message": "Open URL Params",
+    "description": "Keyboard shortcut description"
+  },
+  "cannotReadUrl": {
+    "message": "Cannot read this tab’s URL.",
+    "description": "Shown when the tab URL is unavailable"
+  },
+  "paramsNone": {
+    "message": "No parameters",
+    "description": "Header when the URL has no params"
+  },
+  "params_one": {
+    "message": "$P1$ parameter",
+    "description": "Param count, plural form 'one'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "params_other": {
+    "message": "$P1$ parameters",
+    "description": "Param count, plural form 'other'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeAll": {
+    "message": "Remove all",
+    "description": "Button: remove all params"
+  },
+  "paramNameAria": {
+    "message": "Name of parameter $P1$",
+    "description": "Screen reader label; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "paramValueAria": {
+    "message": "Value of $P1$",
+    "description": "Screen reader label; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeParam": {
+    "message": "Remove “$P1$”",
+    "description": "Tooltip; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "restoreParam": {
+    "message": "Restore “$P1$”",
+    "description": "Tooltip; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyParam": {
+    "message": "Copy as name=value",
+    "description": "Tooltip of the copy button"
+  },
+  "copyParamAria": {
+    "message": "Copy parameter $P1$",
+    "description": "Screen reader label; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copied": {
+    "message": "Copied",
+    "description": "Tooltip after copying"
+  },
+  "copyFailed": {
+    "message": "Could not copy",
+    "description": "Tooltip when copying failed"
+  },
+  "changes_one": {
+    "message": "$P1$ change",
+    "description": "Pending change count, plural 'one'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "changes_other": {
+    "message": "$P1$ changes",
+    "description": "Pending change count, plural 'other'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "discard": {
+    "message": "Discard",
+    "description": "Button: drop pending changes"
+  },
+  "apply": {
+    "message": "Apply",
+    "description": "Button: apply pending changes"
+  },
+  "applyTitle": {
+    "message": "Apply (Enter in a field, or $P1$+Enter)",
+    "description": "Tooltip; $1 = ⌘ or Ctrl",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromClipboard": {
+    "message": "From clipboard",
+    "description": "Clipboard suggestions title"
+  },
+  "addAll": {
+    "message": "Add all",
+    "description": "Button: add all suggestions"
+  },
+  "dismiss": {
+    "message": "Dismiss",
+    "description": "Tooltip: hide suggestions"
+  },
+  "dismissAria": {
+    "message": "Dismiss clipboard suggestions",
+    "description": "Screen reader label"
+  },
+  "add": {
+    "message": "Add",
+    "description": "Button: add"
+  },
+  "addParamAria": {
+    "message": "Add parameter $P1$",
+    "description": "Screen reader label; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "namePlaceholder": {
+    "message": "name",
+    "description": "Placeholder of the name field"
+  },
+  "valuePlaceholder": {
+    "message": "value",
+    "description": "Placeholder of the value field"
+  },
+  "newParamName": {
+    "message": "New parameter name",
+    "description": "Screen reader label"
+  },
+  "newParamValue": {
+    "message": "New parameter value",
+    "description": "Screen reader label"
+  },
+  "favorites": {
+    "message": "★ Favorites",
+    "description": "Button: open favorites"
+  },
+  "favoritesEmpty": {
+    "message": "No favorites yet.",
+    "description": "Favorites list is empty"
+  },
+  "edit": {
+    "message": "Edit",
+    "description": "Button: edit favorites"
+  },
+  "done": {
+    "message": "Done",
+    "description": "Button: finish editing favorites"
+  },
+  "alreadyInUrl": {
+    "message": "Already in the URL",
+    "description": "Tooltip of a favorite already in the URL"
+  },
+  "addFavoriteTitle": {
+    "message": "Add $P1$",
+    "description": "Tooltip; $1 = name=value",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dragTitle": {
+    "message": "Drag to reorder (or use ↑/↓)",
+    "description": "Tooltip of the drag handle"
+  },
+  "moveAria": {
+    "message": "Move $P1$. Use arrow keys to reorder.",
+    "description": "Screen reader label; $1 = favorite name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFavorite": {
+    "message": "Delete “$P1$” from favorites",
+    "description": "Tooltip; $1 = favorite name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFavoriteAria": {
+    "message": "Delete favorite $P1$",
+    "description": "Screen reader label; $1 = favorite name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteNameAria": {
+    "message": "Favorite name",
+    "description": "Screen reader label"
+  },
+  "favoriteValueAria": {
+    "message": "Value of favorite $P1$",
+    "description": "Screen reader label; $1 = favorite name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "newFavoriteName": {
+    "message": "New favorite name",
+    "description": "Screen reader label"
+  },
+  "newFavoriteValue": {
+    "message": "New favorite value",
+    "description": "Screen reader label"
+  },
+  "storageMissing": {
+    "message": "Favorites can’t be saved: storage permission is missing. Reload the extension on chrome://extensions.",
+    "description": "Error when storage permission is missing"
+  },
+  "loadFailed": {
+    "message": "Could not load favorites: $P1$",
+    "description": "Error; $1 = error text",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "saveFailed": {
+    "message": "Could not save favorites: $P1$",
+    "description": "Error; $1 = error text",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  }
+}

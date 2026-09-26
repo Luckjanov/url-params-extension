@@ -1,0 +1,320 @@
+{
+  "extName": {
+    "message": "URL Params",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Просмотр и редактирование параметров URL.",
+    "description": "Extension description"
+  },
+  "commandOpen": {
+    "message": "Открыть URL Params",
+    "description": "Keyboard shortcut description"
+  },
+  "cannotReadUrl": {
+    "message": "Не удалось прочитать URL этой вкладки.",
+    "description": "Shown when the tab URL is unavailable"
+  },
+  "paramsNone": {
+    "message": "Нет параметров",
+    "description": "Header when the URL has no params"
+  },
+  "params_one": {
+    "message": "$P1$ параметр",
+    "description": "Param count, plural form 'one'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "params_few": {
+    "message": "$P1$ параметра",
+    "description": "Param count, plural form 'few'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "params_many": {
+    "message": "$P1$ параметров",
+    "description": "Param count, plural form 'many'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "params_other": {
+    "message": "$P1$ параметра",
+    "description": "Param count, plural form 'other'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeAll": {
+    "message": "Удалить все",
+    "description": "Button: remove all params"
+  },
+  "paramNameAria": {
+    "message": "Имя параметра $P1$",
+    "description": "Screen reader label; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "paramValueAria": {
+    "message": "Значение $P1$",
+    "description": "Screen reader label; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removeParam": {
+    "message": "Удалить «$P1$»",
+    "description": "Tooltip; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "restoreParam": {
+    "message": "Вернуть «$P1$»",
+    "description": "Tooltip; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyParam": {
+    "message": "Копировать как имя=значение",
+    "description": "Tooltip of the copy button"
+  },
+  "copyParamAria": {
+    "message": "Копировать параметр $P1$",
+    "description": "Screen reader label; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copied": {
+    "message": "Скопировано",
+    "description": "Tooltip after copying"
+  },
+  "copyFailed": {
+    "message": "Не удалось скопировать",
+    "description": "Tooltip when copying failed"
+  },
+  "changes_one": {
+    "message": "$P1$ изменение",
+    "description": "Pending change count, plural 'one'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "changes_few": {
+    "message": "$P1$ изменения",
+    "description": "Pending change count, plural 'few'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "changes_many": {
+    "message": "$P1$ изменений",
+    "description": "Pending change count, plural 'many'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "changes_other": {
+    "message": "$P1$ изменения",
+    "description": "Pending change count, plural 'other'",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "discard": {
+    "message": "Отменить",
+    "description": "Button: drop pending changes"
+  },
+  "apply": {
+    "message": "Применить",
+    "description": "Button: apply pending changes"
+  },
+  "applyTitle": {
+    "message": "Применить (Enter в поле или $P1$+Enter)",
+    "description": "Tooltip; $1 = ⌘ or Ctrl",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "fromClipboard": {
+    "message": "Из буфера обмена",
+    "description": "Clipboard suggestions title"
+  },
+  "addAll": {
+    "message": "Добавить все",
+    "description": "Button: add all suggestions"
+  },
+  "dismiss": {
+    "message": "Скрыть",
+    "description": "Tooltip: hide suggestions"
+  },
+  "dismissAria": {
+    "message": "Скрыть предложения из буфера обмена",
+    "description": "Screen reader label"
+  },
+  "add": {
+    "message": "Добавить",
+    "description": "Button: add"
+  },
+  "addParamAria": {
+    "message": "Добавить параметр $P1$",
+    "description": "Screen reader label; $1 = param name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "namePlaceholder": {
+    "message": "имя",
+    "description": "Placeholder of the name field"
+  },
+  "valuePlaceholder": {
+    "message": "значение",
+    "description": "Placeholder of the value field"
+  },
+  "newParamName": {
+    "message": "Имя нового параметра",
+    "description": "Screen reader label"
+  },
+  "newParamValue": {
+    "message": "Значение нового параметра",
+    "description": "Screen reader label"
+  },
+  "favorites": {
+    "message": "★ Избранное",
+    "description": "Button: open favorites"
+  },
+  "favoritesEmpty": {
+    "message": "Пока нет избранного.",
+    "description": "Favorites list is empty"
+  },
+  "edit": {
+    "message": "Изменить",
+    "description": "Button: edit favorites"
+  },
+  "done": {
+    "message": "Готово",
+    "description": "Button: finish editing favorites"
+  },
+  "alreadyInUrl": {
+    "message": "Уже есть в URL",
+    "description": "Tooltip of a favorite already in the URL"
+  },
+  "addFavoriteTitle": {
+    "message": "Добавить $P1$",
+    "description": "Tooltip; $1 = name=value",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "dragTitle": {
+    "message": "Перетащите, чтобы изменить порядок (или ↑/↓)",
+    "description": "Tooltip of the drag handle"
+  },
+  "moveAria": {
+    "message": "Переместить $P1$. Порядок меняется стрелками.",
+    "description": "Screen reader label; $1 = favorite name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFavorite": {
+    "message": "Удалить «$P1$» из избранного",
+    "description": "Tooltip; $1 = favorite name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "deleteFavoriteAria": {
+    "message": "Удалить из избранного $P1$",
+    "description": "Screen reader label; $1 = favorite name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "favoriteNameAria": {
+    "message": "Имя в избранном",
+    "description": "Screen reader label"
+  },
+  "favoriteValueAria": {
+    "message": "Значение избранного $P1$",
+    "description": "Screen reader label; $1 = favorite name",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "newFavoriteName": {
+    "message": "Имя нового избранного",
+    "description": "Screen reader label"
+  },
+  "newFavoriteValue": {
+    "message": "Значение нового избранного",
+    "description": "Screen reader label"
+  },
+  "storageMissing": {
+    "message": "Избранное не сохраняется: нет разрешения на хранилище. Перезагрузите расширение на chrome://extensions.",
+    "description": "Error when storage permission is missing"
+  },
+  "loadFailed": {
+    "message": "Не удалось загрузить избранное: $P1$",
+    "description": "Error; $1 = error text",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "saveFailed": {
+    "message": "Не удалось сохранить избранное: $P1$",
+    "description": "Error; $1 = error text",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  }
+}
