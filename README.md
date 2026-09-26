@@ -20,6 +20,13 @@ icons/                          Extension icons (16, 32, 48, 128 px)
 3. Click **Load unpacked** and select this folder
 4. Pin the extension via the puzzle-piece icon to show it on the toolbar
 
+## Build
+
+`scripts/build.sh` packages the extension into `dist/url-params-<version>.zip` (version is taken from `manifest.json`).
+
+Every push to `main` runs the [Build workflow](.github/workflows/build.yml), which produces the same zip and attaches it
+to the workflow run as an artifact (Actions → Build → run → **Artifacts**).
+
 ## Usage
 
 - Open the popup with the toolbar button or **Alt+Shift+P** (**⌥⇧P** on Mac). Change the shortcut at `chrome://extensions/shortcuts`.
